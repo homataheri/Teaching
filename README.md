@@ -6,9 +6,9 @@ learning during my Ph.D. in Economics.
 
 ## Topics
 
-- Welfare Economics
 - Economics of Insurance
 - Program Evaluation
+- Welfare Economics
 - Google Earth Engine for Economists and Social Scientists
 
 ## Work in Progress
