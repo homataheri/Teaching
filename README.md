@@ -8,6 +8,7 @@ learning during my Ph.D. in Economics.
 
 - Welfare Economics
 - Economics of Insurance
+- Program Evaluation
 - Google Earth Engine for Economists and Social Scientists
 
 ## Work in Progress
