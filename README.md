@@ -13,8 +13,7 @@ learning during my Ph.D. in Economics.
 
 ## Work in Progress
 
-I continue to develop and update these materials as I deepen
-my knowledge of these topics.
+I continue to develop and update these materials as I update my teaching notes.
 
 Feedback and suggestions are welcome. If you use these
 materials, I would love to hear from you.
